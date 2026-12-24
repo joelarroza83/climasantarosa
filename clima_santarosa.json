@@ -1,14 +1,14 @@
 {
     "ciudad": "Santa Rosa, Misiones",
-    "fecha_actualizacion": "23/12/2026 22:05:41",
+    "fecha_actualizacion": "24/12/2026 02:31:34",
     "actual": {
-        "temperatura": 31.9,
-        "humedad": 72,
-        "viento_velocidad": 14.3,
-        "viento_direccion": 28,
+        "temperatura": 30.0,
+        "humedad": 67,
+        "viento_velocidad": 25.2,
+        "viento_direccion": 17,
         "lluvia": 0.0,
-        "presion": 986.5,
-        "uv": 0.6
+        "presion": 987.6,
+        "uv": 0.0
     },
     "historial": {
         "horas": [
@@ -53,15 +53,15 @@
             34.1,
             34.4,
             34.9,
-            34.9,
+            35.4,
+            35.1,
             34.7,
-            34.3,
-            33.4,
-            31.9,
-            31.1,
-            30.6,
+            33.8,
+            32.1,
+            31.3,
+            30.7,
             30.1,
-            30.0
+            30.1
         ],
         "humedad": [
             85,
@@ -79,15 +79,15 @@
             63,
             59,
             57,
-            57,
-            59,
-            62,
-            67,
+            54,
+            56,
+            60,
+            65,
+            70,
+            69,
+            70,
             72,
-            72,
-            72,
-            73,
-            71
+            69
         ],
         "lluvia": [
             0.0,
